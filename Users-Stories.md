@@ -1,4 +1,3 @@
-# User Stories
 * As an anonymous user, I want to be able to search for products
     * view the price history
     * popularity
