@@ -1,1 +1,1 @@
-![Workflow Diagram](https://files.slack.com/files-pri/T09R1TK9Q-F0DLGCNBG/workflow-wishcastr.png)
+![Workflow Diagram](https://github.com/wishcastr/wishcastr/blob/develop/app/images/wishcastr_workflow.png)
