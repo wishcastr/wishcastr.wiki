@@ -1,4 +1,4 @@
-* As an anonymous user, I want to be able to search for products (#21)
+* As an anonymous user, I want to be able to search for products
     * view the price history
     * view the popularity of the item.
     * be able to click on a link directing me to buy the item immediately.
