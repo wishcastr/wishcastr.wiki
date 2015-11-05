@@ -15,5 +15,4 @@
 
 ***
 
-## Stretch Goals.
-
+## Stretch Goals
